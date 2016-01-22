@@ -11,4 +11,4 @@ The following worked on RedHat and might help other first timers like me:
 ;; define what files should open automatically in snakemake-mode, I'm using xxx.sm for these  
 (add-to-list 'auto-mode-alist '("\\.sm\\'" . snakemake-mode))  
   
-4) Launch an emacs session "emacs myFabulousSnakemakeScript.sn"  
+4) Launch an emacs session "emacs myFabulousSnakemakeScript.sm"  
